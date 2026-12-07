@@ -207,6 +207,14 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 .figs span{display:block;font-size:14px;color:var(--ink-2);margin-top:10px;line-height:1.45}
 
 /* Testimonials */
+.team{background:var(--terra-wash)}
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.person{background:#fff;border:1px solid var(--line);border-radius:3px;padding:clamp(24px,2.6vw,34px)}
+.person .ph{width:96px;height:96px;border-radius:50%;object-fit:cover;background:var(--terra-tint);color:var(--terra);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:300;font-family:var(--f-display)}
+.person h3{font-size:clamp(22px,2vw,26px);font-weight:300;margin-top:22px}
+.person .role{display:block;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-top:8px}
+.person p{font-size:15px;color:var(--ink-2);font-weight:300;margin-top:14px}
+@media (max-width:900px){.team-grid{grid-template-columns:1fr}}
 .words{background:var(--terra-tint);position:relative;overflow:hidden}
 .words .ring{left:-160px;bottom:-200px;width:520px}
 .quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,72px);position:relative}
@@ -331,6 +339,7 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
       <a href="#cup">CBH Cup 2027</a>
       <a href="#rwanda">Why Rwanda</a>
       <a href="#good">Sport for good</a>
+      <a href="#team">Our team</a>
       <a class="btn btn-solid" href="#enquire">Enquire</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
@@ -546,6 +555,17 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
       <div class="quotes">
         <blockquote class="rv"><p>We've toured Rwanda twice and it's incredible. The Gahanga Stadium is beautiful, the cricket is challenging and there's so much to do and see in the country. The tour experience was seamless from start to finish.</p><footer><b>George Dean</b>Chairman, Cambridge to Casablanca Cycling Cricket Club</footer></blockquote>
         <blockquote class="rv"><p>It was just the most extraordinary week. We had a wonderful time and learnt a huge amount, and there's some serious, raw talent in Rwanda!</p><footer><b>Quinton Newcomb</b>Tour Captain, The Grannies Cricket Club</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="band team" id="team">
+    <div class="wrap">
+      <div class="sec-head rv"><div><span class="eyebrow">Our team</span><h2 class="h2">The people behind <em class="it">your trip</em></h2></div><p>A small team with deep roots in Rwanda, planning every tour ourselves and on the ground with you from arrival to departure.</p></div>
+      <div class="team-grid">
+        <div class="person rv"><div class="ph" aria-hidden="true">K</div><h3>[Your name]</h3><span class="role">Founder</span><p>[One or two lines about you and your connection to Rwanda.]</p></div>
+        <div class="person rv"><div class="ph" aria-hidden="true">W</div><h3>Will</h3><span class="role">Golf and cricket tours</span><p>Will looks after our golf breaks and cricket tours, from tee times and fixtures to the safari and gorilla extras.</p></div>
+        <div class="person rv"><div class="ph" aria-hidden="true">A</div><h3>Ariella</h3><span class="role">Cycling, hiking and leisure</span><p>Ariella leads our cycling, hiking and leisure trips across Rwanda's hills, lakes and national parks.</p></div>
       </div>
     </div>
   </section>
