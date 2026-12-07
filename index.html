@@ -109,7 +109,7 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 @media (max-width:900px){.depart .inset{height:150px}}
 
 /* Finder */
-.finder-wrap{position:relative;z-index:5;margin-top:-56px}
+.finder-wrap{position:relative;z-index:5;margin-top:-56px;padding-bottom:8px;background:linear-gradient(to bottom,transparent 56px,#171615 56px)}
 .finder{background:#fff;border-radius:4px;box-shadow:0 24px 60px rgba(26,26,26,.14);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;align-items:stretch}
 .finder label{display:flex;flex-direction:column;gap:4px;padding:22px 28px;border-right:1px solid var(--line);min-width:0}
 .finder label span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey)}
@@ -197,8 +197,12 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 .why-bg{position:absolute;inset:0;background:url(stadium-aerial.webp) center/cover;opacity:.32}
 .why::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,22,21,.96) 0%,rgba(23,22,21,.82) 45%,rgba(23,22,21,.55) 100%)}
 .why .wrap{position:relative;z-index:2}
-.why .h2{color:#fff;margin-top:18px;max-width:16ch}
+.why .h2{color:#fff;margin-top:18px;max-width:18ch}
 .why .lead{color:var(--on-dark-2);margin-top:22px}
+.why-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,52px);max-width:900px}
+.why-stats b{display:block;font-weight:300;font-size:clamp(32px,3.4vw,44px);line-height:1;color:#e09a7c}
+.why-stats span{display:block;font-size:14px;color:var(--on-dark-2);margin-top:10px;line-height:1.45;max-width:24ch}
+@media (max-width:600px){.why-stats{grid-template-columns:1fr;gap:20px}}
 .reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);margin-top:clamp(44px,6vw,70px);border:1px solid rgba(255,255,255,.14)}
 .reason{background:rgba(23,22,21,.86);padding:32px 30px 36px;min-width:0}
 .reason .n{font-size:13px;letter-spacing:.2em;color:#e09a7c}
@@ -362,8 +366,8 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
           <a href="#tour-wellness">Wellness</a>
         </div>
       </div>
-      <a href="#cup">CBH Cup 2027</a>
       <a href="#rwanda">Why Rwanda</a>
+      <a href="#cup">CBH Cup 2027</a>
       <!-- <a href="#good">Travel with purpose</a> -->
       <a href="#team">Our team</a>
       <a class="btn btn-solid" href="#enquire">Enquire</a>
@@ -430,18 +434,24 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
     </div>
   </div>
 
-  <section class="band intro">
-    <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" stroke="#F3E4DD" stroke-width="9" stroke-dasharray="205 46.3" transform="rotate(-12 50 50)"/></svg>
-    <div class="wrap grid">
-      <div class="rv">
-        <span class="eyebrow">Kinetica Travel</span>
-        <h2 style="margin-top:22px">We build trips around the thing you love to do, then add <b>the Rwanda</b> you came to see.</h2>
-        <p class="lead">A week of cricket ends with lions on the Akagera plains. A golf break finishes at a gorilla family in the volcanoes. Every tour is run from our base in Kigali, with our own hosts, drivers and guides on the ground from arrival to departure.</p>
+  <section class="band why on-dark" id="rwanda">
+    <div class="why-bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow">Why Rwanda</span>
+      <h2 class="h2">Small country, big adventures</h2>
+      <p class="lead">Mountains, savannah, lakes and rainforest, packed into a country a little bigger than Wales. A morning tee time and an afternoon with the wildlife fit easily into the same trip.</p>
+      <div class="why-stats">
+        <div><b>8h 40m</b><span>direct overnight flight from London Heathrow</span></div>
+        <div><b>Free</b><span>30-day visa on arrival for UK passport holders</span></div>
+        <div><b>3 hrs</b><span>or less from Kigali to the gorillas, the savannah or Lake Kivu</span></div>
       </div>
-      <div class="facts rv">
-        <div class="fact"><b>No.1</b><span>in sub-Saharan Africa for perceived personal safety (Gallup)</span></div>
-        <div class="fact"><b>0</b><span>visas needed for UK passport holders</span></div>
-        <div class="fact"><b>1</b><span>direct overnight flight from London to Kigali</span></div>
+      <div class="reasons">
+        <div class="reason rv"><span class="n">01</span><h3>Built for active travel</h3><p>A Gary Player championship golf course, international cricket at Gahanga, the Congo Nile cycling trail and volcano treks, all in one country.</p></div>
+        <div class="reason rv"><span class="n">02</span><h3>Wildlife on your doorstep</h3><p>Mountain gorillas and golden monkeys in the Virunga volcanoes, the Big Five in Akagera, and chimpanzees in Nyungwe Forest.</p></div>
+        <div class="reason rv"><span class="n">03</span><h3>Short distances</h3><p>Good roads and short drives mean more time playing, riding and exploring, and less time in the car.</p></div>
+        <div class="reason rv"><span class="n">04</span><h3>Safe and welcoming</h3><p>One of the safest countries in Africa, where most people say they feel safe walking alone at night, and famous for its warm hospitality.</p></div>
+        <div class="reason rv"><span class="n">05</span><h3>A green, modern capital</h3><p>Kigali is known for its clean streets, plastic bag ban, lively restaurants and some of the best coffee in Africa.</p></div>
+        <div class="reason rv"><span class="n">06</span><h3>Travel that gives back</h3><p>Ten per cent of national park revenue goes to the communities living around the parks, so your visit supports local schools and health centres.</p></div>
       </div>
     </div>
   </section>
@@ -553,22 +563,6 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
     </div>
   </section>
 
-  <section class="band why on-dark" id="rwanda">
-    <div class="why-bg" aria-hidden="true"></div>
-    <div class="wrap">
-      <span class="eyebrow">Why Rwanda</span>
-      <h2 class="h2">Clean, green and <em class="it">easy to love</em></h2>
-      <p class="lead">Compact enough to see a lot in a week, safe enough to relax, and still one of the least crowded places to see gorillas and the Big Five.</p>
-      <div class="reasons">
-        <div class="reason rv"><span class="n">01</span><h3>Safe and welcoming</h3><p>Ranked first in sub-Saharan Africa for perceived personal safety, with famously warm hospitality.</p></div>
-        <div class="reason rv"><span class="n">02</span><h3>Easy to reach</h3><p>Visa free for UK passport holders, with direct overnight flights from London to Kigali.</p></div>
-        <div class="reason rv"><span class="n">03</span><h3>Easy to explore</h3><p>Short distances and good roads, so a game drive or a trek fits between matches.</p></div>
-        <div class="reason rv"><span class="n">04</span><h3>Gorillas and the Big Five</h3><p>Mountain gorillas in the Virunga volcanoes, savannah in Akagera, lakes and rainforest in between.</p></div>
-        <div class="reason rv"><span class="n">05</span><h3>A modern capital</h3><p>Kigali is known for its clean streets, good restaurants and a lively coffee culture.</p></div>
-        <div class="reason rv"><span class="n">06</span><h3>A remarkable story</h3><p>A country defined by renewal, with women holding 63.75% of seats in Parliament, the highest share in the world.</p></div>
-      </div>
-    </div>
-  </section>
 
   <!-- Travel with purpose: hidden until ready. Remove "hidden" to show it again. -->
   <section class="band good" id="good" hidden>
@@ -677,6 +671,9 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
     var open=document.body.classList.toggle('menu-open');
     btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu');
   });
+  (function(){var w=document.querySelector('.finder-wrap'),r=document.getElementById('rwanda');if(!w||!r)return;
+    function fit(){var o=Math.max(0,w.offsetHeight-56);w.style.background='none';w.style.paddingBottom='0';r.style.marginTop=(-o)+'px';r.style.paddingTop='calc(clamp(72px,10vw,128px) + '+o+'px)'}
+    fit();addEventListener('resize',fit);addEventListener('load',fit)})();
   document.querySelectorAll('.sub a').forEach(function(a){a.addEventListener('click',function(){var c=document.querySelector(a.getAttribute('href'));if(!c)return;c.classList.add('pulse');setTimeout(function(){c.classList.remove('pulse')},2600)})});
   document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open');btn.setAttribute('aria-expanded','false')})});
 
