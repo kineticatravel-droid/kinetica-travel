@@ -89,7 +89,7 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 
 /* Hero */
 .hero{position:relative;min-height:min(92vh,880px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#20201f}
-.hero-img{position:absolute;inset:0;background:url(hero.webp) center 62%/cover no-repeat;transform:scale(1.06);animation:drift 22s ease-out forwards}
+.hero-img{position:absolute;inset:0;background:url(kigali.webp) center 55%/cover no-repeat;transform:scale(1.06);animation:drift 22s ease-out forwards}
 @keyframes drift{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,15,.55) 0%,rgba(18,16,15,.12) 32%,rgba(18,16,15,.2) 55%,rgba(18,16,15,.82) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-block:160px 150px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:end}
@@ -105,6 +105,8 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 .depart dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:14px;color:rgba(255,255,255,.8)}
 .depart dt{color:rgba(255,255,255,.55)}
 .depart dd{margin:0}
+.depart .inset{display:block;width:calc(100% + 52px);max-width:none;margin:-26px -26px 22px;height:170px;object-fit:cover;border-radius:4px 4px 0 0}
+@media (max-width:900px){.depart .inset{height:150px}}
 
 /* Finder */
 .finder-wrap{position:relative;z-index:5;margin-top:-56px}
@@ -193,7 +195,7 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 
 /* Why Rwanda */
 .why{position:relative;color:var(--on-dark);background:#171615;overflow:hidden}
-.why-bg{position:absolute;inset:0;background:url(kigali.webp) center/cover;opacity:.32}
+.why-bg{position:absolute;inset:0;background:url(stadium-aerial.webp) center/cover;opacity:.32}
 .why::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,22,21,.96) 0%,rgba(23,22,21,.82) 45%,rgba(23,22,21,.55) 100%)}
 .why .wrap{position:relative;z-index:2}
 .why .h2{color:#fff;margin-top:18px;max-width:16ch}
@@ -373,7 +375,7 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
 
 <main id="top">
   <section class="hero">
-    <div class="hero-img" role="img" aria-label="Gahanga Cricket Stadium in Kigali, with its brick vaulted pavilion"></div>
+    <div class="hero-img" role="img" aria-label="Central Kigali, with tree-lined boulevards and the city skyline on green hills"></div>
     <div class="wrap">
       <div>
         <span class="eyebrow">Active travel from Kigali</span>
@@ -385,6 +387,7 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
         </div>
       </div>
       <a class="depart" href="#cup">
+        <img class="inset" src="hero.webp" alt="Cricket at Gahanga Stadium, with its brick vaulted pavilion">
         <small>Next departure</small>
         <strong>The Cricket Builds Hope Cup</strong>
         <dl>
