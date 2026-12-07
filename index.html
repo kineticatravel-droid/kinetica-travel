@@ -249,9 +249,13 @@ blockquote footer{margin-top:24px;font-size:14px;color:var(--ink-2)}
 blockquote footer b{display:block;font-weight:500;color:var(--ink);font-size:15.5px}
 
 /* Gallery */
-.gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(120px,15vw,210px);gap:10px}
-.gallery img{width:100%;height:100%;object-fit:cover;border-radius:2px}
-.g1{grid-column:span 2;grid-row:span 2}.g2{grid-column:span 2}.g3{grid-column:span 2}.g4{grid-column:span 1}.g5{grid-column:span 1}.g6{grid-column:span 2}
+.gal-strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 max(var(--gut),calc((100vw - var(--max))/2 + var(--gut))) 18px;scroll-padding-left:max(var(--gut),calc((100vw - var(--max))/2 + var(--gut)));scrollbar-width:thin;scrollbar-color:var(--terra) transparent}
+.slide{flex:0 0 auto;height:clamp(300px,38vw,480px);margin:0;position:relative;scroll-snap-align:start;border-radius:4px;overflow:hidden}
+.slide img{height:100%;width:auto;max-width:none;display:block;object-fit:cover}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55))}
+.gal-nav{display:flex;gap:10px}
+.gal-btn{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;font-size:18px;cursor:pointer;color:var(--ink);transition:background .25s,color .25s}
+.gal-btn:hover{background:var(--terra);border-color:var(--terra);color:#fff}
 
 /* Enquire */
 .enq{position:relative;color:#fff;background:#1d1b1a;overflow:hidden}
@@ -328,8 +332,7 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
   .feat-img img{aspect-ratio:4/3.4}
   .feat-img .inset{right:-20px;bottom:-28px;width:38%}
   .quotes{grid-template-columns:1fr}
-  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(130px,38vw,240px)}
-  .g1{grid-column:span 2;grid-row:span 1}.g2,.g3,.g6{grid-column:span 2}.g4,.g5{grid-column:span 1}
+  .slide{height:340px}
 }
 @media (max-width:600px){
   body{font-size:16px}
@@ -626,16 +629,23 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
     </div>
   </section>
 
-  <section class="band" aria-label="Gallery">
+  <section class="band gal-band" aria-label="Gallery">
     <div class="wrap">
-      <div class="gallery">
-        <img class="g1 rv" src="stadium-aerial.webp" alt="Aerial view of Gahanga Cricket Stadium among green hills" loading="lazy">
-        <img class="g2 rv" src="kigali-night.webp" alt="Kigali Convention Centre lit up at night" loading="lazy">
-        <img class="g3 rv" src="dinner.webp" alt="Touring party at a long dinner table" loading="lazy">
-        <img class="g4 rv" src="boundary.webp" alt="Players relaxing on the pavilion terrace" loading="lazy">
-        <img class="g5 rv" src="gorilla-hill.webp" alt="Gorilla on a hillside" loading="lazy">
-        <img class="g6 rv" src="safari.webp" alt="Safari vehicle in Akagera" loading="lazy">
+      <div class="sec-head rv"><div><span class="eyebrow">Gallery</span><h2 class="h2">Rwanda in pictures</h2></div>
+        <div class="gal-nav"><button type="button" class="gal-btn" data-dir="-1" aria-label="Previous photos">&#8592;</button><button type="button" class="gal-btn" data-dir="1" aria-label="Next photos">&#8594;</button></div>
       </div>
+    </div>
+    <div class="gal-strip" tabindex="0" aria-label="Photo gallery, scroll sideways">
+        <figure class="slide"><img src="gal-batter-gahanga.webp" alt="Batting at Gahanga, in front of the vaulted pavilion" loading="lazy"><figcaption>Gahanga Cricket Stadium</figcaption></figure>
+        <figure class="slide"><img src="lions.webp" alt="Three lionesses walking through long grass in Akagera" loading="lazy"><figcaption>Akagera National Park</figcaption></figure>
+        <figure class="slide"><img src="stadium-aerial.webp" alt="Aerial view of Gahanga Cricket Stadium among green hills" loading="lazy"><figcaption>The land of a thousand hills</figcaption></figure>
+        <figure class="slide"><img src="gal-womens-cricket.webp" alt="Women’s cricket at Gahanga under a big sky" loading="lazy"><figcaption>Community cricket</figcaption></figure>
+        <figure class="slide"><img src="golf.webp" alt="Fairway at Kigali Golf Resort with the city behind" loading="lazy"><figcaption>Kigali Golf Resort & Villas</figcaption></figure>
+        <figure class="slide"><img src="gorilla-hill.webp" alt="Mountain gorilla on a green hillside" loading="lazy"><figcaption>Volcanoes National Park</figcaption></figure>
+        <figure class="slide"><img src="gal-community-cricket.webp" alt="Community cricket match in golden evening light" loading="lazy"><figcaption>Cricket for everyone</figcaption></figure>
+        <figure class="slide"><img src="kigali-night.webp" alt="Kigali Convention Centre lit up at night" loading="lazy"><figcaption>Kigali by night</figcaption></figure>
+        <figure class="slide"><img src="gal-batter-shot.webp" alt="Touring batter playing a shot" loading="lazy"><figcaption>Match day</figcaption></figure>
+        <figure class="slide"><img src="dinner.webp" alt="Touring party at a long dinner table" loading="lazy"><figcaption>Evenings together</figcaption></figure>
     </div>
   </section>
 
@@ -695,6 +705,7 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
     function fit(){var o=Math.max(0,w.offsetHeight-56);w.style.background='none';w.style.paddingBottom='0';r.style.marginTop=(-o)+'px';r.style.paddingTop='calc(clamp(72px,10vw,128px) + '+o+'px)'}
     fit();addEventListener('resize',fit);addEventListener('load',fit)})();
   document.querySelectorAll('.vid-poster').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0&modestbranding=1';f.title='Visit Rwanda: official destination film';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;b.replaceWith(f)})});
+  document.querySelectorAll('.gal-btn').forEach(function(b){b.addEventListener('click',function(){var st=document.querySelector('.gal-strip');st.scrollBy({left:(+b.dataset.dir)*st.clientWidth*0.8,behavior:'smooth'})})});
   document.querySelectorAll('.sub a').forEach(function(a){a.addEventListener('click',function(){var c=document.querySelector(a.getAttribute('href'));if(!c)return;c.classList.add('pulse');setTimeout(function(){c.classList.remove('pulse')},2600)})});
   document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open');btn.setAttribute('aria-expanded','false')})});
 
