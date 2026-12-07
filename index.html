@@ -203,6 +203,9 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 .why-stats b{display:block;font-weight:300;font-size:clamp(32px,3.4vw,44px);line-height:1;color:#e09a7c}
 .why-stats span{display:block;font-size:14px;color:var(--on-dark-2);margin-top:10px;line-height:1.45;max-width:24ch}
 @media (max-width:600px){.why-stats{grid-template-columns:1fr;gap:20px}}
+.why-video{margin-top:clamp(40px,5vw,60px);max-width:980px}
+.why-video iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:4px;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.why-video-cap{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-2);margin-top:12px}
 .reasons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);margin-top:clamp(44px,6vw,70px);border:1px solid rgba(255,255,255,.14)}
 .reason{background:rgba(23,22,21,.86);padding:32px 30px 36px;min-width:0}
 .reason .n{font-size:13px;letter-spacing:.2em;color:#e09a7c}
@@ -444,6 +447,10 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
         <div><b>8h 40m</b><span>direct overnight flight from London Heathrow</span></div>
         <div><b>Free</b><span>30-day visa on arrival for UK passport holders</span></div>
         <div><b>3 hrs</b><span>or less from Kigali to the gorillas, the savannah or Lake Kivu</span></div>
+      </div>
+      <div class="why-video rv">
+        <iframe src="https://www.youtube-nocookie.com/embed/-kerFdxWG-w?rel=0&amp;modestbranding=1" title="Visit Rwanda: official destination film" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <p class="why-video-cap">Video: Visit Rwanda</p>
       </div>
       <div class="reasons">
         <div class="reason rv"><span class="n">01</span><h3>Built for active travel</h3><p>A Gary Player championship golf course, international cricket at Gahanga, the Congo Nile cycling trail and volcano treks, all in one country.</p></div>
