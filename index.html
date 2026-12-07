@@ -177,10 +177,9 @@ body.menu-open .menu-btn span:nth-child(2){top:21px;transform:rotate(-45deg)}
 .itin-head{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:26px}
 .itin-head h3{font-size:clamp(24px,2.4vw,32px);font-weight:300}
 .itin-head p{font-size:14px;color:var(--grey)}
-.track{display:grid;grid-template-columns:repeat(8,minmax(210px,1fr));gap:0;overflow-x:auto;scroll-snap-type:x mandatory;border-top:1px solid var(--ink);scrollbar-width:thin}
+.track{display:grid;grid-template-columns:repeat(8,minmax(210px,1fr));gap:0;overflow-x:auto;scroll-snap-type:x mandatory;padding-top:7px;background:linear-gradient(var(--ink),var(--ink)) 0 12px/100% 1px no-repeat local;scrollbar-width:thin}
 .day{scroll-snap-align:start;padding:22px 22px 26px 0;position:relative}
-.day::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:#fff;border:1.5px solid var(--ink)}
-.day.hi::before{background:var(--terra);border-color:var(--terra)}
+.day::before{content:"";position:absolute;top:0;left:0;width:11px;height:11px;border-radius:50%;background:var(--terra)}
 .day small{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);display:block;margin-top:6px}
 .day b{display:block;font-weight:500;font-size:16.5px;margin:8px 0 6px;line-height:1.3}
 .day p{font-size:14.5px;line-height:1.55;color:var(--ink-2);font-weight:300}
@@ -535,14 +534,14 @@ form.f{background:#fff;color:var(--ink);border-radius:4px;padding:clamp(26px,3.4
           <p>Saturday to Saturday. Scroll for the full week.</p>
         </div>
         <div class="track" tabindex="0" aria-label="Day by day itinerary">
-          <div class="day"><small>Day 1 · Sat</small><b>Arrive in Kigali</b><p>City tour with the Genocide Memorial and lunch at Hotel Rwanda, then a briefing and welcome dinner at Gahanga.</p></div>
+          <div class="day"><small>Day 1 · Sat</small><b>Arrive in Kigali</b><p>City tour with the Genocide Memorial and lunch at Hôtel des Mille Collines, then a briefing and welcome dinner at Gahanga.</p></div>
           <div class="day hi"><small>Day 2 · Sun</small><b>Opening match</b><p>First game at the Gahanga Stadium, boundary drinks with the opposition, then dinner in town.</p></div>
           <div class="day"><small>Day 3 · Mon</small><b>Second match</b><p>Gahanga or the Kicukiro University Ground. A swim and a sundowner after play.</p></div>
           <div class="day"><small>Day 4 · Tue</small><b>Akagera National Park</b><p>Early start for a Big Five game drive and lunch beside one of the park's lakes.</p></div>
           <div class="day"><small>Day 5 · Wed</small><b>Golf and coaching</b><p>A round at Kigali Golf Course or a slow coffee morning, then coaching at a local school or hub.</p></div>
           <div class="day hi"><small>Day 6 · Thu</small><b>Final group match</b><p>The last round robin game decides the finalists. Dinner at the city's best grill.</p></div>
           <div class="day hi"><small>Day 7 · Fri</small><b>Finals Day</b><p>Play for the trophy, then the closing dinner at Eagle View Lodge above the city.</p></div>
-          <div class="day"><small>Day 8 · Sat</small><b>Umuganda and home</b><p>Join the monthly community service day, shop for Rwandan crafts, then the overnight flight to London.</p></div>
+          <div class="day"><small>Day 8 · Sat</small><b>Umuganda and home</b><p>Join the monthly community service day, shop for Rwandan crafts, then fly out.</p></div>
         </div>
       </div>
 
